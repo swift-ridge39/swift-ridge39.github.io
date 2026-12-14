@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>u视娱乐utv56_在线影视内容平台_高清视频娱乐资讯</title>
+<meta name="description" content="u视娱乐utv56是专注高清影视与娱乐内容的在线平台，提供热门剧集、电影资讯、综艺看点与观影指南，为用户带来清晰流畅的影视娱乐体验。">
+<meta name="keywords" content="u视娱乐utv56,在线影视,高清视频,娱乐资讯,影视平台">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "u视娱乐utv56",
+  "url": "https://www.utv56.example.com/",
+  "description": "u视娱乐utv56在线影视内容平台，提供热门剧集、电影资讯、综艺看点与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "u视娱乐utv56"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2f4fa3;
+  --accent:#f2b64a;
+  --accent-2:#ff8a5b;
+  --ink:#1a2233;
+  --ink-soft:#48546e;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(27,42,74,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:800}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem);margin-bottom:.4em}
+p{color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;
+  color:var(--brand-2);font-weight:700;text-transform:uppercase;
+  margin-bottom:.5em;
+}
+section{padding:clamp(48px,7vw,88px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,44px)}
+.btn{
+  display:inline-flex;align-items:center;gap:.5em;
+  padding:.72em 1.5em;border-radius:999px;font-weight:700;font-size:.95rem;
+  background:var(--brand);color:#fff;transition:.25s ease;
+  box-shadow:0 6px 18px rgba(27,42,74,.22);
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--brand);box-shadow:none;border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* ===== header ===== */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1.2rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:900;font-size:1.12rem;color:var(--brand);letter-spacing:.01em}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent-2));font-size:1rem;
+}
+.nav-links{display:flex;gap:.3rem;margin-left:auto;list-style:none}
+.nav-links a{
+  display:block;padding:.5em .85em;border-radius:9px;font-weight:600;font-size:.94rem;color:var(--ink-soft);
+  transition:.2s;
+}
+.nav-links a:hover,.nav-links a.active{background:#eef2fb;color:var(--brand)}
+.nav-cta{display:inline-flex}
+.menu-toggle{display:none;width:44px;height:44px;border-radius:11px;border:1px solid var(--line);margin-left:auto;align-items:center;justify-content:center}
+.menu-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:radial-gradient(circle at 80% 10%,#31498a 0%,#1b2a4a 55%,#131d33 100%);
+  padding:clamp(56px,8vw,104px) 0;
+}
+.hero::after{
+  content:"";position:absolute;right:-140px;top:-120px;width:440px;height:440px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,182,74,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,56px);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4vw,2.85rem);margin-bottom:.55em;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#c9d3e8;max-width:36em;font-size:clamp(.96rem,1.4vw,1.06rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6em}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.55)}
+.hero .btn.ghost:hover{background:#fff;color:var(--brand)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px);margin-top:2.2em}
+.hero-stats b{display:block;font-size:1.6rem;color:var(--accent);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:#aebbd6}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.4);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--brand);
+  padding:.7em 1.1em;border-radius:14px;font-weight:800;font-size:.88rem;box-shadow:var(--shadow);
+}
+
+/* ===== cards / grids ===== */
+.grid{display:grid;gap:clamp(16px,2.4vw,28px)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border-radius:var(--radius);padding:clamp(20px,2.6vw,30px);
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(27,42,74,.05);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c8d4ee}
+.card .icon{
+  width:48px;height:48px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:#eef2fb;color:var(--brand-2);margin-bottom:1em;
+}
+.card h3{color:var(--brand)}
+.card p{font-size:.94rem}
+
+/* hot shows */
+.show-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,26px)}
+.show{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.show:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.show .thumb{position:relative;overflow:hidden}
+.show .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.show:hover .thumb img{transform:scale(1.06)}
+.show .tag{
+  position:absolute;top:12px;left:12px;background:var(--accent);color:#3a2600;
+  font-size:.75rem;font-weight:800;padding:.3em .75em;border-radius:999px;
+}
+.show .body{padding:1.1em 1.2em 1.3em;display:flex;flex-direction:column;gap:.5em;flex:1}
+.show h3{font-size:1.05rem;color:var(--brand)}
+.show p{font-size:.9rem;flex:1}
+.meta{display:flex;align-items:center;gap:.9rem;font-size:.82rem;color:#7a86a0;flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.4em;padding:.35em .8em;border-radius:999px;
+  border:1px solid var(--line);font-size:.82rem;font-weight:700;color:var(--ink-soft);transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent-2);color:var(--accent-2)}
+.like-btn.on{background:#fff0e9;border-color:var(--accent-2);color:var(--accent-2)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6em}
+.chip{
+  padding:.45em 1.05em;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2em;flex-wrap:wrap}
+.search-row input{
+  flex:1;min-width:220px;padding:.8em 1.1em;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand-2);border-color:transparent}
+.empty-hint{display:none;padding:1.4em;text-align:center;color:var(--ink-soft);background:#fff;border-radius:12px;border:1px dashed var(--line)}
+
+/* news */
+.news-list{display:flex;flex-direction:column;gap:clamp(14px,2vw,22px)}
+.news-item{
+  display:grid;grid-template-columns:130px 1fr;gap:clamp(14px,2.4vw,26px);align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:box-shadow .25s,border-color .25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c8d4ee}
+.news-item img{aspect-ratio:1/1;object-fit:cover;height:100%}
+.news-item .txt{padding:1em 1.2em 1em 0}
+.news-item h3{font-size:1.02rem;color:var(--brand);margin-bottom:.3em}
+.news-item p{font-size:.9rem}
+.news-item .date{font-size:.78rem;color:#8b96ad;font-weight:700;letter-spacing:.04em}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1em;
+  padding:1.05em 1.3em;font-weight:700;font-size:1rem;text-align:left;color:var(--brand);
+}
+.faq-q .plus{flex:none;width:26px;height:26px;border-radius:50%;background:#eef2fb;display:grid;place-items:center;transition:.25s;font-weight:800;color:var(--brand-2)}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.3em 1.2em;font-size:.93rem}
+
+/* stats strip */
+.strip{background:linear-gradient(120deg,var(--brand),#223764);color:#fff}
+.strip .inner{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(16px,3vw,32px);text-align:center}
+.strip b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:var(--accent)}
+.strip span{font-size:.86rem;color:#c2cde3}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#fff6e6,#eef2fb);
+  border-radius:24px;padding:clamp(28px,4.5vw,52px);
+  display:flex;flex-wrap:wrap;gap:1.4rem;justify-content:space-between;align-items:center;
+  border:1px solid #e6d8bd;
+}
+.cta h2{margin-bottom:.25em}
+
+/* footer */
+footer.site{background:#131d33;color:#aebbd6;padding:clamp(40px,6vw,70px) 0 0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(24px,4vw,46px);padding-bottom:2.6rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.9em;font-weight:800}
+footer.site a{font-size:.9rem;display:block;padding:.22em 0;transition:.2s;color:#aebbd6}
+footer.site a:hover{color:var(--accent)}
+.foot-brand .logo{color:#fff;margin-bottom:.8em}
+.foot-brand p{font-size:.88rem;color:#8b9ab8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding:1.3rem 0;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f8dab}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1a2233;color:#fff;padding:.75em 1.4em;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:520px}
+  .show-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .strip .inner{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    padding:.6rem 1rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 16px 30px rgba(27,42,74,.12);
+    display:none;margin:0;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8em .9em}
+  .menu-toggle{display:flex}
+  .nav-cta{display:none}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .show-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .strip .inner{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="u视娱乐utv56 首页">
+      <span class="mark">u</span>
+      <span>u视娱乐utv56</span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">平台简介</a></li>
+        <li><a href="#shows">热播片单</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#news">娱乐资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <a href="#shows" class="btn nav-cta">立即观影</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-controls="navLinks" aria-expanded="false">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#9db3e6">UTV56 · 高清影视娱乐</span>
+        <h1 id="heroTitle">u视娱乐utv56，把<em>好剧好片</em>装进每个夜晚</h1>
+        <p>u视娱乐utv56 是一个聚焦在线影视观看与娱乐资讯的内容平台。我们把热播剧集、口碑电影、综艺看点和观影指南整合在一起，用清晰的分类和流畅的播放体验，帮你在碎片时间里快速找到想看的那一部。</p>
+        <div class="hero-actions">
+          <a href="#shows" class="btn">浏览热播片单</a>
+          <a href="#guide" class="btn ghost">查看观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3600+</b><span>精选影视条目</span></div>
+          <div><b>18</b><span>内容分类频道</span></div>
+          <div><b>4K</b><span>高清画质支持</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="u视娱乐utv56 家庭客厅大屏观影场景，屏幕上方光影映照" width="900" height="675" loading="eager">
+        <span class="hero-badge">今夜推荐 · 剧情片单已更新</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于平台</span>
+        <h2 id="aboutTitle">u视娱乐utv56 是怎样的一个影视内容平台</h2>
+        <p>u视娱乐utv56 用内容编辑的视角整理影视资源，而不是简单罗列。每一条片单都配有剧情简述、看点标签与适合的观影场景，帮助你在三分钟内完成一次选择。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>精选而不堆量</h3>
+          <p>u视娱乐utv56 的编辑团队每天从大量剧集与电影中筛出值得看的部分，按题材、口碑、时长和适合人群打标签，让片单更像一份可执行的选择清单，而不是无穷无尽的列表。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◷</div>
+          <h3>适配碎片时间</h3>
+          <p>通勤二十分钟、午休半小时、周末一整晚，u视娱乐utv56 会按照可支配时长推荐不同长度的内容，短剧、单元剧、两小时长片都有对应入口，减少反复挑选的消耗。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>清晰与流畅优先</h3>
+          <p>播放体验上，u视娱乐utv56 支持多档清晰度自适应，弱网环境自动降档，大屏与小屏之间切换顺畅。画质与进度记忆同步，追剧不必每次从头找位置。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS STRIP -->
+  <section class="strip" aria-label="平台数据概览" style="padding:clamp(30px,4vw,46px) 0">
+    <div class="wrap inner">
+      <div><b>3600+</b><span>影视条目收录</span></div>
+      <div><b>26万</b><span>月度活跃观影用户</span></div>
+      <div><b>98.6%</b><span>播放成功率</span></div>
+      <div><b>7×24</b><span>内容更新与巡检</span></div>
+    </div>
+  </section>
+
+  <!-- SHOWS -->
+  <section id="shows" aria-labelledby="showsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">热播片单</span>
+        <h2 id="showsTitle">u视娱乐utv56 本周值得打开的六部作品</h2>
+        <p>下面的片单由 u视娱乐utv56 编辑组按剧集、电影、综艺三个方向梳理，点击标签可以快速筛选，搜索框支持按片名或关键词过滤。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧集">剧集</button>
+        <button class="chip" data-filter="电影">电影</button>
+        <button class="chip" data-filter="综艺">综艺</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+      </div>
+      <div class="search-row">
+        <input type="search" id="showSearch" placeholder="搜索片名、题材或看点关键词…" aria-label="搜索片单">
+      </div>
+
+      <div class="show-grid" id="showGrid">
+        <article class="show" data-type="剧集" data-key="长夜灯塔 悬疑 都市 剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 剧集《长夜灯塔》都市夜景氛围海报" loading="lazy" width="700" height="438">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="body">
+            <h3>长夜灯塔</h3>
+            <p>一座沿海小城的旧灯塔重新亮起，牵出二十年前的悬案。叙事克制，氛围感强，适合喜欢慢节奏悬疑的观众。</p>
+            <div class="meta">
+              <span>都市悬疑</span><span>24 集</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">1284</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-type="电影" data-key="夏日回声 青春 成长 剧情">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 电影《夏日回声》海边夏日青春场景" loading="lazy" width="700" height="438">
+            <span class="tag">电影</span>
+          </div>
+          <div class="body">
+            <h3>夏日回声</h3>
+            <p>毕业前最后一个夏天，三个朋友用一台旧录音机记录彼此。温和的青春片，适合夜晚独自慢慢看。</p>
+            <div class="meta">
+              <span>青春成长</span><span>112 分钟</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">2367</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-type="综艺" data-key="城市慢游 旅行 生活 纪实">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 综艺《城市慢游》城市街景漫步画面" loading="lazy" width="700" height="438">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="body">
+            <h3>城市慢游</h3>
+            <p>每期走进一座城市，用一天时间逛菜市场、老街与河岸。节奏舒缓，适合作为周末的背景内容。</p>
+            <div class="meta">
+              <span>旅行生活</span><span>每周五更新</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">981</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-type="纪录" data-key="深海之下 自然 纪录 海洋">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1559825481-12a05cc00344?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 纪录片《深海之下》海洋水下蓝色画面" loading="lazy" width="700" height="438">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="body">
+            <h3>深海之下</h3>
+            <p>跟随研究船深入三千米海沟，记录一群少被看见的生物。画面震撼，旁白信息密度高，适合大屏观看。</p>
+            <div class="meta">
+              <span>自然纪录</span><span>6 集</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">1743</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-type="剧集" data-key="厨房里的第七天 生活 治愈 家庭">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 剧集《厨房里的第七天》厨房烹饪生活场景" loading="lazy" width="700" height="438">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="body">
+            <h3>厨房里的第七天</h3>
+            <p>一家小餐馆的每周休息日，店里的人轮流做一道家常菜。轻喜剧的生活流作品，节奏舒适。</p>
+            <div class="meta">
+              <span>生活治愈</span><span>12 集</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">1106</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="show" data-type="电影" data-key="逆风航线 冒险 剧情 传记">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=70" alt="u视娱乐utv56 电影《逆风航线》飞机舷窗与云层画面" loading="lazy" width="700" height="438">
+            <span class="tag">电影</span>
+          </div>
+          <div class="body">
+            <h3>逆风航线</h3>
+            <p>一段跨越三十年的飞行生涯，讲的是技术、胆识与时代变化。适合喜欢人物传记和工业题材的观众。</p>
+            <div class="meta">
+              <span>人物冒险</span><span>134 分钟</span>
+              <button class="like-btn" data-like="0" aria-pressed="false">♡ <span class="num">2059</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-hint" id="emptyHint">没有找到匹配的片单，试试更换关键词，或切换上方类型标签。</div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">在 u视娱乐utv56 找到适合自己的那一部</h2>
+        <p>选片其实是一件需要方法的事。u视娱乐utv56 把观影决策拆成几个简单步骤，你可以按这套思路快速缩小范围。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">1</div>
+          <h3>先确定可支配时长</h3>
+          <p>如果只有一小时以内，可以优先选择单元剧或综艺短片；两小时以上再考虑长片和电影。u视娱乐utv56 的片单页标注了单集时长与总集数，方便在开始前先做时间预算，避免看到一半被迫中断。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">2</div>
+          <h3>按情绪而非类型选</h3>
+          <p>比起直接挑类型，先想清楚今天想要轻松、紧张还是安静。想看放松的内容时，生活流剧集和旅行综艺更合适；需要强度时，都市悬疑和人物冒险类作品会更有代入感。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">3</div>
+          <h3>留意画质与设备</h3>
+          <p>自然纪录和视效突出的电影建议在大屏上观看，开启高清晰度会更接近原本的画面意图；通勤途中则可以选择信息密度稍低的内容，避免频繁暂停影响节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">4</div>
+          <h3>用标签做好收藏</h3>
+          <p>看到感兴趣但暂时没时间的作品，可以点击收藏加入待看清单。u视娱乐utv56 的片单支持收藏状态切换，回来时不必重新搜索，清单里会保留你之前标记的内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">娱乐资讯</span>
+        <h2 id="newsTitle">u视娱乐utv56 内容观察与片单动态</h2>
+        <p>平台近期的内容更新、类型趋势与观影话题整理，帮助你了解片单之外的变化。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?auto=format&fit=crop&w=300&q=70" alt="u视娱乐utv56 悬疑题材片单更新相关剧照氛围" loading="lazy" width="300" height="300">
+          <div class="txt">
+            <span class="date">2026 / 12 / 01</span>
+            <h3>都市悬疑片单上新，慢节奏叙事更受欢迎</h3>
+            <p>近期 u视娱乐utv56 的悬疑分类里，强调人物与环境关系的慢节奏剧集观看完成率更高。观众更愿意为氛围和细节停留，而不是单纯依赖反转密度。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=300&q=70" alt="u视娱乐utv56 家庭大屏观影设备与客厅灯光" loading="lazy" width="300" height="300">
+          <div class="txt">
+            <span class="date">2026 / 11 / 26</span>
+            <h3>大屏观看比例提升，清晰度自适应成为刚需</h3>
+            <p>u视娱乐utv56 的播放数据显示，电视与投影端的观看时长占比持续上升。用户对画质自适应的需求更明确，弱网环境下自动降档能显著减少中断。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=300&q=70" alt="u视娱乐utv56 纪录片自然题材画面与拍摄设备" loading="lazy" width="300" height="300">
+          <div class="txt">
+            <span class="date">2026 / 11 / 19</span>
+            <h3>自然纪录专题上线，深海与山地题材并列热门</h3>
+            <p>本季 u视娱乐utv56 上线的自然纪录专题中，深海与高海拔山地两类题材并列热门。高信息密度的旁白与稳定的画面节奏，是这类作品被反复回看的主要原因。</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=300&q=70" alt="u视娱乐utv56 生活治愈剧集厨房与餐桌场景" loading="lazy" width="300" height="300">
+          <div class="txt">
+            <span class="date">2026 / 11 / 10</span>
+            <h3>生活流剧集回温，短集数作品更易被看完</h3>
+            <p>单集时长在四十分钟以内、总集数控制在十五集以内的生活剧，在 u视娱乐utv56 上的完播率表现更稳定。轻量叙事与日常场景，成为许多人睡前的固定选择。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 u视娱乐utv56 的常见疑问</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">u视娱乐utv56 的片单多久更新一次？<span class="plus">+</span></button>
+          <div class="faq-a"><p>编辑组每周固定整理一次主片单，遇到集中上线的内容会临时增补。分类频道中的剧集、电影、综艺、纪录模块会根据平台更新节奏同步调整，片单排序也会参考近期的观看与收藏情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">播放不流畅时应该怎么处理？<span class="plus">+</span></button>
+          <div class="faq-a"><p>u视娱乐utv56 默认开启清晰度自适应，弱网环境会自动降档。如果仍出现卡顿，可以先切换网络环境，或在播放界面手动选择更低的清晰度；大屏设备建议优先使用有线或稳定无线网络。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞会保留吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>登录状态下，收藏与点赞记录会与账号绑定并在多端同步。未登录时部分标记只在本设备临时保留。建议登录后再整理待看清单，避免更换设备后需要重新查找。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片单中的推荐依据是什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>u视娱乐utv56 的推荐由内容编辑筛选与用户行为数据共同构成。编辑负责题材、口碑与可看性的判断，数据侧则参考完播率、收藏量与回看频次，两者结合后形成最终的片单排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈内容或播放问题？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以在页面底部的联系入口提交问题，说明所在页面、设备类型与大致时间。u视娱乐utv56 的内容巡检团队会按提交顺序核查，播放类问题通常会在一个工作日内给出初步回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <div style="max-width:560px">
+          <span class="eyebrow">开始你的片单</span>
+          <h2 id="ctaTitle">今晚就从 u视娱乐utv56 挑一部开始</h2>
+          <p>无论是一个人安静地看纪录，还是和家人一起挑一部生活剧，u视娱乐utv56 都希望让选择这件事变得简单一点。</p>
+        </div>
+        <div style="display:flex;gap:.8rem;flex-wrap:wrap">
+          <a href="#shows" class="btn">回到热播片单</a>
+          <button class="btn ghost" id="copyBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark">u</span><span>u视娱乐utv56</span></div>
+        <p>u视娱乐utv56 专注在线影视内容整理与娱乐资讯分享，提供剧集、电影、综艺与纪录等分类片单，让每一次打开都更接近你想看的内容。</p>
+      </div>
+      <div>
+        <h4>内容频道</h4>
+        <a href="#shows">热播剧集</a>
+        <a href="#shows">口碑电影</a>
+        <a href="#shows">生活综艺</a>
+        <a href="#shows">自然纪录</a>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <a href="#guide">观影指南</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">平台动态</a>
+        <a href="#contact">问题反馈</a>
+      </div>
+      <div>
+        <h4>关于 u视娱乐utv56</h4>
+        <p style="font-size:.88rem;color:#8b9ab8">内容更新：每日巡检，每周片单整理<br>服务支持：7×24 小时播放监测<br>平台定位：在线影视内容与娱乐资讯</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 u视娱乐utv56 · 保留所有权利</span>
+      <span>在线影视内容平台 · 高清视频娱乐资讯</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navLinks=document.getElementById('navLinks');
+  var menuToggle=document.getElementById('menuToggle');
+  menuToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){navLinks.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}
+  });
+
+  var toastEl=document.getElementById('toast'),timer;
+  function toast(msg){
+    toastEl.textContent=msg;toastEl.classList.add('show');
+    clearTimeout(timer);timer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');}).catch(function(){toast('复制失败，请手动复制');});
+    }else{
+      toast('页面链接：'+url);
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var shows=Array.prototype.slice.call(document.querySelectorAll('.show'));
+  var search=document.getElementById('showSearch');
+  var empty=document.getElementById('emptyHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    shows.forEach(function(el){
+      var type=el.getAttribute('data-type');
+      var key=el.getAttribute('data-key')||'';
+      var okType=(currentFilter==='all'||type===currentFilter);
+      var okKw=(!kw||key.toLowerCase().indexOf(kw)>-1);
+      var show=okType&&okKw;
+      el.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    empty.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('.num');
+      var on=btn.classList.toggle('on');
+      var val=parseInt(num.textContent,10)||0;
+      num.textContent=on?val+1:val-1;
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.firstChild.nodeValue=on?'♥ ':'♡ ';
+    });
+  });
+
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'),a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+'px'):'0px';
+    });
+  });
+
+  var sections=document.querySelectorAll('main section[id]');
+  var links=navLinks.querySelectorAll('a[href^="#"]');
+  var observer=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        var id=en.target.getAttribute('id');
+        links.forEach(function(l){
+          l.classList.toggle('active',l.getAttribute('href')==='#'+id);
+        });
+      }
+    });
+  },{rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){observer.observe(s);});
+})();
+</script>
+</body>
+</html>
